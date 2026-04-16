@@ -1,0 +1,61 @@
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# Dependencies
+node_modules/
+*.pem
+package-lock.json
+yarn.lock
+
+# Testing
+.jest/
+coverage/
+
+# Build
+build/
+.cache/
+
+# Metro bundler cache
+.metro-cache/
+.metro-cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Misc
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+

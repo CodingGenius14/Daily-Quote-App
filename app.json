@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Daily Quotes",
+    "slug": "daily-quotes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "backgroundColor": "#ffffff"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "platforms": ["ios", "android"]
+  }
+}
