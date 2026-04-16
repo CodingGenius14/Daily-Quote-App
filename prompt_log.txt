@@ -1,0 +1,14 @@
+Built using Github Copilot Claude Haiku 4.5
+
+Prompts: 
+- Generate a react native mobile app that allows displays a new daily quote each day and allows the user to add the quote to their favourites, share it to their contacts
+  and view all their favourite quotes
+
+- add a light / dark mode feature to the app
+
+- in the view favourites screen, any time the user adds a quote to their favourite list, create a folder with the name of the quote's author and keep all quotes by that 
+  author in the same folder
+
+- allow the user to remove a favourite quote and if a folder has 0 quotes in it make sure to delete the folder
+
+- allow the user to copy a quote to their clipboard
